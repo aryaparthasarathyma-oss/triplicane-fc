@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - triplicane-fc-project.zip
+      - .github/workflows/extract-site.yml
   workflow_dispatch:
 
 permissions:
