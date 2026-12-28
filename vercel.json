@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": "other",
-  "buildCommand": "unzip -o triplicane-fc-project.zip -d .",
+  "buildCommand": "unzip -o triplicane-fc-project.zip -d . && test -f triplicane-fc/index.html && test -f triplicane-fc/app.js && test -f triplicane-fc/style.css",
   "outputDirectory": "triplicane-fc",
   "cleanUrls": true,
   "trailingSlash": false
