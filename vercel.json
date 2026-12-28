@@ -1,1 +1,8 @@
-{"cleanUrls":true,"trailingSlash":false}
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "other",
+  "buildCommand": "unzip -o triplicane-fc-project.zip -d .",
+  "outputDirectory": "triplicane-fc",
+  "cleanUrls": true,
+  "trailingSlash": false
+}
